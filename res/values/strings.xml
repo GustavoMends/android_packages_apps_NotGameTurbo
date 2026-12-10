@@ -5,7 +5,6 @@
 -->
 <resources>
     <string name="app_name">NotGameTurbo</string>
-    <string name="settings_summary">Per-app touch game mode and tuning</string>
 
     <string name="sysfs_error_title">Touch nodes unavailable</string>
     <string name="sysfs_error_message">The touch nodes under /sys/class/touch are missing or not writable. Game mode won\'t work.</string>

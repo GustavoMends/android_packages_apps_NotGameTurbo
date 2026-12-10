@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">NotGameTurbo</string>
-    <string name="settings_summary">Personaliza a resposta ao toque em cada jogo ou app</string>
     <string name="sysfs_error_title">Controles de toque indisponíveis</string>
     <string name="sysfs_error_message">O dispositivo não oferece os controles necessários ou não permite alterá-los. O modo de jogo está indisponível.</string>
     <string name="retry">Tentar novamente</string>
