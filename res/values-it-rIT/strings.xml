@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">NotGameTurbo</string>
+
+    <string name="sysfs_error_title">Impostazioni del tocco non disponibili</string>
+    <string name="sysfs_error_message">La modalità di gioco non funziona perché il dispositivo non supporta le impostazioni del tocco necessarie o non consente di modificarle.</string>
+    <string name="retry">Riprova</string>
+    <string name="exit">Esci</string>
+
+    <string name="games_category_title">Giochi</string>
+    <string name="custom_category_title">App aggiunte</string>
+
+    <string name="add_app_title">Aggiungi app…</string>
+    <string name="add_app_dialog_title">Scegli un’app</string>
+
+    <string name="remove_app_title">Rimuovere l’app dall’elenco?</string>
+    <string name="remove_app_message">%1$s resterà installata e manterrà le impostazioni della modalità di gioco.</string>
+    <string name="remove_app_confirm">Rimuovi</string>
+    <string name="add_app_summary">Tocca e tieni premuta un’app che hai aggiunto per rimuoverla dall’elenco</string>
+
+    <string name="no_games_summary">Nessun gioco trovato. Puoi aggiungere app qui sotto.</string>
+
+    <string name="app_enable_title">Modalità di gioco</string>
+    <string name="app_enabled">Attiva</string>
+
+    <string name="touch_test_title">Test del campionamento del tocco</string>
+    <string name="touch_test_game_mode">Modalità di gioco</string>
+
+    <string name="super_report_title">Campionamento ad alta frequenza</string>
+    <string name="super_report_summary">Aumenta la frequenza di campionamento del tocco da 240 Hz a 480 Hz</string>
+
+    <string name="tuning_category_title">Impostazioni del tocco</string>
+    <string name="tuning_unavailable_summary">Questo schermo non consente di personalizzare le impostazioni del tocco.</string>
+    <string name="tune_up_threshold">Soglia di rilevamento del rilascio</string>
+    <string name="tune_tolerance">Tolleranza ai piccoli movimenti</string>
+    <string name="tune_aim_sensitivity">Sensibilità della mira</string>
+    <string name="tune_tap_stability">Stabilità del tocco</string>
+    <string name="tune_edge_filter">Filtro dei tocchi sui bordi</string>
+
+    <string name="expert_mode_title">Profilo predefinito</string>
+    <string name="expert_mode_summary">Applica un profilo senza modificare le impostazioni manuali</string>
+    <string name="expert_preset_title">Profilo del tocco</string>
+
+    <string name="debug_title">Diagnostica del tocco</string>
+    <string name="debug_querying">Lettura dei valori…</string>
+    <string name="debug_refresh">Aggiorna</string>
+
+    <string name="reset_title">Ripristina impostazioni predefinite</string>
+    <string name="reset_message">Reimpostare la modalità di gioco per questa app? Verrà disattivata e le tue modifiche saranno annullate.</string>
+
+    <string name="touch_test_rate">%1$d Hz</string>
+    <string name="touch_test_stats">"Picco: %1$d Hz    Media (1 s): %2$d Hz"</string>
+    <string name="touch_test_dragging">Continua a trascinare il dito…</string>
+    <string name="touch_test_instruction">Tocca e trascina per misurare</string>
+
+    <string name="debug_panel_orientation">Orientamento dello schermo</string>
+
+    <string name="debug_mode_title">%1$s (%2$d)</string>
+
+    <string name="debug_mode_values">"Attuale: %1$s  Predefinito: %2$s  Min: %3$s  Max: %4$s  Valori: %5$s"</string>
+</resources>

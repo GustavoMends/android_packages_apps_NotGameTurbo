@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">NotGameTurbo</string>
+
+    <string name="sysfs_error_title">Réglages tactiles indisponibles</string>
+    <string name="sysfs_error_message">Le mode Jeu ne peut pas démarrer. Cet appareil ne propose pas les réglages tactiles requis ou ne permet pas de les modifier.</string>
+    <string name="retry">Réessayer</string>
+    <string name="exit">Quitter</string>
+
+    <string name="games_category_title">Jeux</string>
+    <string name="custom_category_title">Applis ajoutées</string>
+
+    <string name="add_app_title">Ajouter une appli…</string>
+    <string name="add_app_dialog_title">Choisissez une appli</string>
+
+    <string name="remove_app_title">Retirer l’appli de la liste ?</string>
+    <string name="remove_app_message">%1$s restera installée et conservera ses réglages du mode Jeu.</string>
+    <string name="remove_app_confirm">Retirer</string>
+    <string name="add_app_summary">Appuyez de manière prolongée sur une appli ajoutée pour la retirer de la liste</string>
+
+    <string name="no_games_summary">Aucun jeu détecté. Vous pouvez ajouter des applis ci-dessous.</string>
+
+    <string name="app_enable_title">Mode Jeu</string>
+    <string name="app_enabled">Activé</string>
+
+    <string name="touch_test_title">Tester l’échantillonnage tactile</string>
+    <string name="touch_test_game_mode">Mode Jeu</string>
+
+    <string name="super_report_title">Échantillonnage haute fréquence</string>
+    <string name="super_report_summary">Fait passer la fréquence d’échantillonnage tactile de 240 Hz à 480 Hz</string>
+
+    <string name="tuning_category_title">Réglages tactiles</string>
+    <string name="tuning_unavailable_summary">Cet écran ne permet pas de personnaliser les réglages tactiles.</string>
+    <string name="tune_up_threshold">Seuil de relâchement</string>
+    <string name="tune_tolerance">Tolérance aux petits mouvements</string>
+    <string name="tune_aim_sensitivity">Sensibilité de la visée</string>
+    <string name="tune_tap_stability">Stabilité des appuis</string>
+    <string name="tune_edge_filter">Filtrage des appuis sur les bords</string>
+
+    <string name="expert_mode_title">Profil prédéfini</string>
+    <string name="expert_mode_summary">Applique un profil sans modifier vos réglages manuels</string>
+    <string name="expert_preset_title">Profil tactile</string>
+
+    <string name="debug_title">Diagnostic tactile</string>
+    <string name="debug_querying">Lecture des valeurs…</string>
+    <string name="debug_refresh">Actualiser</string>
+
+    <string name="reset_title">Rétablir les valeurs par défaut</string>
+    <string name="reset_message">Réinitialiser le mode Jeu pour cette appli ? Cette action désactivera le mode Jeu et effacera ses réglages personnalisés.</string>
+
+    <string name="touch_test_rate">%1$d Hz</string>
+    <string name="touch_test_stats">"Pic : %1$d Hz    Moy. (1 s) : %2$d Hz"</string>
+    <string name="touch_test_dragging">Continuez à faire glisser le doigt…</string>
+    <string name="touch_test_instruction">Faites glisser le doigt pour mesurer</string>
+
+    <string name="debug_panel_orientation">Orientation de l’écran</string>
+
+    <string name="debug_mode_title">%1$s (%2$d)</string>
+
+    <string name="debug_mode_values">"Valeur actuelle : %1$s  Par défaut : %2$s  Min. : %3$s  Max. : %4$s  Valeurs : %5$s"</string>
+</resources>

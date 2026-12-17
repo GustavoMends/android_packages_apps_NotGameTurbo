@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">NotGameTurbo</string>
+
+    <string name="sysfs_error_title">터치 설정을 사용할 수 없음</string>
+    <string name="sysfs_error_message">기기에서 필요한 터치 설정을 지원하지 않거나 설정을 변경할 수 없어 게임 모드를 사용할 수 없습니다.</string>
+    <string name="retry">다시 시도</string>
+    <string name="exit">종료</string>
+
+    <string name="games_category_title">게임</string>
+    <string name="custom_category_title">추가한 앱</string>
+
+    <string name="add_app_title">앱 추가…</string>
+    <string name="add_app_dialog_title">앱 선택</string>
+
+    <string name="remove_app_title">목록에서 앱을 삭제할까요?</string>
+    <string name="remove_app_message">%1$s 앱은 기기에 그대로 남고 게임 모드 설정도 유지됩니다.</string>
+    <string name="remove_app_confirm">목록에서 삭제</string>
+    <string name="add_app_summary">추가한 앱을 길게 터치하면 목록에서 삭제할 수 있습니다</string>
+
+    <string name="no_games_summary">게임을 찾을 수 없습니다. 아래에서 앱을 직접 추가하세요.</string>
+
+    <string name="app_enable_title">게임 모드</string>
+    <string name="app_enabled">사용 중</string>
+
+    <string name="touch_test_title">터치 샘플링 속도 테스트</string>
+    <string name="touch_test_game_mode">게임 모드</string>
+
+    <string name="super_report_title">고속 터치 샘플링</string>
+    <string name="super_report_summary">터치 감지 빈도를 240Hz에서 480Hz로 높입니다</string>
+
+    <string name="tuning_category_title">터치 설정</string>
+    <string name="tuning_unavailable_summary">이 화면에서는 터치 설정을 조정할 수 없습니다.</string>
+    <string name="tune_up_threshold">손가락을 뗄 때의 감지 임계값</string>
+    <string name="tune_tolerance">미세한 움직임 허용 범위</string>
+    <string name="tune_aim_sensitivity">조준 감도</string>
+    <string name="tune_tap_stability">탭 안정성</string>
+    <string name="tune_edge_filter">화면 가장자리 오터치 방지</string>
+
+    <string name="expert_mode_title">프리셋</string>
+    <string name="expert_mode_summary">직접 설정한 값을 유지하면서 프리셋을 적용합니다</string>
+    <string name="expert_preset_title">터치 프로필</string>
+
+    <string name="debug_title">터치 진단</string>
+    <string name="debug_querying">값을 읽는 중…</string>
+    <string name="debug_refresh">새로고침</string>
+
+    <string name="reset_title">기본값으로 재설정</string>
+    <string name="reset_message">이 앱의 게임 모드 설정을 초기화할까요? 이 앱의 게임 모드가 꺼지고 직접 지정한 게임 모드 설정이 삭제됩니다.</string>
+
+    <string name="touch_test_rate">%1$dHz</string>
+    <string name="touch_test_stats">"최고: %1$dHz    평균(1초): %2$dHz"</string>
+    <string name="touch_test_dragging">계속 손가락을 움직이세요…</string>
+    <string name="touch_test_instruction">화면을 터치한 채 드래그하여 측정하세요</string>
+
+    <string name="debug_panel_orientation">화면 방향</string>
+
+    <string name="debug_mode_title">%1$s (%2$d)</string>
+
+    <string name="debug_mode_values">"현재 값: %1$s  기본값: %2$s  최솟값: %3$s  최댓값: %4$s  설정 가능한 값: %5$s"</string>
+</resources>

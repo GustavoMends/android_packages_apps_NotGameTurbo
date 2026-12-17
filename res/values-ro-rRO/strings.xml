@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">NotGameTurbo</string>
+
+    <string name="sysfs_error_title">Setările tactile nu sunt disponibile</string>
+    <string name="sysfs_error_message">Modul de joc nu poate porni. Dispozitivul nu acceptă setările tactile necesare sau nu permite modificarea lor.</string>
+    <string name="retry">Încearcă din nou</string>
+    <string name="exit">Ieși</string>
+
+    <string name="games_category_title">Jocuri</string>
+    <string name="custom_category_title">Aplicații adăugate</string>
+
+    <string name="add_app_title">Adaugă o aplicație…</string>
+    <string name="add_app_dialog_title">Alege o aplicație</string>
+
+    <string name="remove_app_title">Elimini aplicația din listă?</string>
+    <string name="remove_app_message">Aplicația %1$s va rămâne instalată și va păstra setările modului de joc.</string>
+    <string name="remove_app_confirm">Elimină</string>
+    <string name="add_app_summary">Atinge lung o aplicație adăugată pentru a o elimina din listă</string>
+
+    <string name="no_games_summary">Nu s-au găsit jocuri. Poți adăuga aplicații mai jos.</string>
+
+    <string name="app_enable_title">Mod de joc</string>
+    <string name="app_enabled">Activat</string>
+
+    <string name="touch_test_title">Testează eșantionarea tactilă</string>
+    <string name="touch_test_game_mode">Mod de joc</string>
+
+    <string name="super_report_title">Rată mare de eșantionare tactilă</string>
+    <string name="super_report_summary">Crește frecvența de înregistrare a atingerilor de la 240 Hz la 480 Hz</string>
+
+    <string name="tuning_category_title">Setări tactile</string>
+    <string name="tuning_unavailable_summary">Acest ecran nu permite personalizarea setărilor tactile.</string>
+    <string name="tune_up_threshold">Detectarea ridicării degetului</string>
+    <string name="tune_tolerance">Toleranță la mișcări mici</string>
+    <string name="tune_aim_sensitivity">Sensibilitate la țintire</string>
+    <string name="tune_tap_stability">Stabilitatea atingerilor</string>
+    <string name="tune_edge_filter">Filtrarea atingerilor la margini</string>
+
+    <string name="expert_mode_title">Profil prestabilit</string>
+    <string name="expert_mode_summary">Aplică un profil fără să modifice setările manuale</string>
+    <string name="expert_preset_title">Profil tactil</string>
+
+    <string name="debug_title">Diagnosticare tactilă</string>
+    <string name="debug_querying">Se citesc valorile…</string>
+    <string name="debug_refresh">Actualizează</string>
+
+    <string name="reset_title">Restabilește setările prestabilite</string>
+    <string name="reset_message">Resetezi modul de joc pentru această aplicație? Modul se va dezactiva, iar setările personalizate se vor șterge.</string>
+
+    <string name="touch_test_rate">%1$d Hz</string>
+    <string name="touch_test_stats">"Max.: %1$d Hz    Medie (1 s): %2$d Hz"</string>
+    <string name="touch_test_dragging">Continuă să miști degetul…</string>
+    <string name="touch_test_instruction">Glisează pentru a măsura</string>
+
+    <string name="debug_panel_orientation">Orientarea ecranului</string>
+
+    <string name="debug_mode_title">%1$s (%2$d)</string>
+
+    <string name="debug_mode_values">"Valoare actuală: %1$s  Prestabilită: %2$s  Min.: %3$s  Max.: %4$s  Valori: %5$s"</string>
+</resources>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">NotGameTurbo</string>
+
+    <string name="sysfs_error_title">Setelan sentuhan tidak tersedia</string>
+    <string name="sysfs_error_message">Mode game tidak dapat dijalankan. Perangkat ini tidak mendukung setelan sentuhan yang diperlukan atau tidak mengizinkan perubahan.</string>
+    <string name="retry">Coba lagi</string>
+    <string name="exit">Keluar</string>
+
+    <string name="games_category_title">Game</string>
+    <string name="custom_category_title">Aplikasi yang ditambahkan</string>
+
+    <string name="add_app_title">Tambahkan aplikasi…</string>
+    <string name="add_app_dialog_title">Pilih aplikasi</string>
+
+    <string name="remove_app_title">Hapus aplikasi dari daftar?</string>
+    <string name="remove_app_message">%1$s akan tetap terinstal dan setelan mode game untuk aplikasi ini tidak akan berubah.</string>
+    <string name="remove_app_confirm">Hapus dari daftar</string>
+    <string name="add_app_summary">Sentuh lama aplikasi yang telah ditambahkan untuk menghapusnya dari daftar</string>
+
+    <string name="no_games_summary">Game tidak ditemukan. Anda dapat menambahkan aplikasi di bawah.</string>
+
+    <string name="app_enable_title">Mode game</string>
+    <string name="app_enabled">Aktif</string>
+
+    <string name="touch_test_title">Uji laju sampling sentuhan</string>
+    <string name="touch_test_game_mode">Mode game</string>
+
+    <string name="super_report_title">Laju sampling sentuhan tinggi</string>
+    <string name="super_report_summary">Meningkatkan frekuensi perekaman sentuhan dari 240 Hz menjadi 480 Hz</string>
+
+    <string name="tuning_category_title">Setelan sentuhan</string>
+    <string name="tuning_unavailable_summary">Setelan sentuhan pada layar ini tidak dapat disesuaikan.</string>
+    <string name="tune_up_threshold">Ambang deteksi saat jari diangkat</string>
+    <string name="tune_tolerance">Toleransi gerakan kecil</string>
+    <string name="tune_aim_sensitivity">Sensitivitas bidikan</string>
+    <string name="tune_tap_stability">Stabilitas ketukan</string>
+    <string name="tune_edge_filter">Filter sentuhan di tepi layar</string>
+
+    <string name="expert_mode_title">Profil prasetel</string>
+    <string name="expert_mode_summary">Menerapkan profil bawaan tanpa mengubah setelan manual Anda</string>
+    <string name="expert_preset_title">Profil sentuhan</string>
+
+    <string name="debug_title">Diagnostik sentuhan</string>
+    <string name="debug_querying">Membaca nilai…</string>
+    <string name="debug_refresh">Muat ulang</string>
+
+    <string name="reset_title">Reset ke default</string>
+    <string name="reset_message">Reset mode game untuk aplikasi ini? Mode game akan dinonaktifkan dan setelan khususnya akan dihapus.</string>
+
+    <string name="touch_test_rate">%1$d Hz</string>
+    <string name="touch_test_stats">"Puncak: %1$d Hz    Rata-rata (1 dtk): %2$d Hz"</string>
+    <string name="touch_test_dragging">Terus geser jari Anda…</string>
+    <string name="touch_test_instruction">Sentuh dan geser untuk mengukur</string>
+
+    <string name="debug_panel_orientation">Orientasi layar</string>
+
+    <string name="debug_mode_title">%1$s (%2$d)</string>
+
+    <string name="debug_mode_values">"Saat ini: %1$s  Default: %2$s  Min.: %3$s  Maks.: %4$s  Nilai: %5$s"</string>
+</resources>

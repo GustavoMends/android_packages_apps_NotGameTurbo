@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">NotGameTurbo</string>
+
+    <string name="sysfs_error_title">Berührungseinstellungen nicht verfügbar</string>
+    <string name="sysfs_error_message">Der Spielmodus kann nicht gestartet werden. Dieses Gerät unterstützt die nötigen Berührungseinstellungen nicht oder lässt keine Änderungen zu.</string>
+    <string name="retry">Erneut versuchen</string>
+    <string name="exit">Beenden</string>
+
+    <string name="games_category_title">Spiele</string>
+    <string name="custom_category_title">Hinzugefügte Apps</string>
+
+    <string name="add_app_title">App hinzufügen…</string>
+    <string name="add_app_dialog_title">App auswählen</string>
+
+    <string name="remove_app_title">App aus der Liste entfernen?</string>
+    <string name="remove_app_message">%1$s bleibt installiert. Die Einstellungen für den Spielmodus bleiben erhalten.</string>
+    <string name="remove_app_confirm">Entfernen</string>
+    <string name="add_app_summary">Halte eine hinzugefügte App gedrückt, um sie aus der Liste zu entfernen</string>
+
+    <string name="no_games_summary">Keine Spiele gefunden. Du kannst unten Apps hinzufügen.</string>
+
+    <string name="app_enable_title">Spielmodus</string>
+    <string name="app_enabled">An</string>
+
+    <string name="touch_test_title">Touch-Abtastrate testen</string>
+    <string name="touch_test_game_mode">Spielmodus</string>
+
+    <string name="super_report_title">Hohe Abtastrate</string>
+    <string name="super_report_summary">Erhöht die Abtastrate des Touchscreens von 240 Hz auf 480 Hz</string>
+
+    <string name="tuning_category_title">Berührungseinstellungen</string>
+    <string name="tuning_unavailable_summary">Die Berührungseinstellungen lassen sich bei diesem Touchscreen nicht anpassen.</string>
+    <string name="tune_up_threshold">Erkennung beim Loslassen</string>
+    <string name="tune_tolerance">Toleranz für kleine Bewegungen</string>
+    <string name="tune_aim_sensitivity">Zielempfindlichkeit</string>
+    <string name="tune_tap_stability">Stabilität beim Tippen</string>
+    <string name="tune_edge_filter">Filter für Berührungen am Rand</string>
+
+    <string name="expert_mode_title">Vordefiniertes Profil</string>
+    <string name="expert_mode_summary">Wendet ein Profil an, ohne deine manuellen Einstellungen zu ändern</string>
+    <string name="expert_preset_title">Berührungsprofil</string>
+
+    <string name="debug_title">Touchscreen-Diagnose</string>
+    <string name="debug_querying">Werte werden gelesen…</string>
+    <string name="debug_refresh">Aktualisieren</string>
+
+    <string name="reset_title">Auf Standard zurücksetzen</string>
+    <string name="reset_message">Spielmodus für diese App zurücksetzen? Dadurch wird er deaktiviert und deine Anpassungen für diese App werden gelöscht.</string>
+
+    <string name="touch_test_rate">%1$d Hz</string>
+    <string name="touch_test_stats">"Maximum: %1$d Hz    Ø (1 s): %2$d Hz"</string>
+    <string name="touch_test_dragging">Bewege deinen Finger weiter…</string>
+    <string name="touch_test_instruction">Zum Messen über das Display wischen</string>
+
+    <string name="debug_panel_orientation">Displayausrichtung</string>
+
+    <string name="debug_mode_title">%1$s (%2$d)</string>
+
+    <string name="debug_mode_values">"Aktuell: %1$s  Standard: %2$s  Min.: %3$s  Max.: %4$s  Werte: %5$s"</string>
+</resources>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">NotGameTurbo</string>
+
+    <string name="sysfs_error_title">Dokunma ayarları kullanılamıyor</string>
+    <string name="sysfs_error_message">Oyun modu başlatılamıyor. Bu cihaz gerekli dokunma ayarlarını desteklemiyor veya değiştirmenize izin vermiyor.</string>
+    <string name="retry">Tekrar dene</string>
+    <string name="exit">Çıkış</string>
+
+    <string name="games_category_title">Oyunlar</string>
+    <string name="custom_category_title">Eklenen uygulamalar</string>
+
+    <string name="add_app_title">Uygulama ekle…</string>
+    <string name="add_app_dialog_title">Bir uygulama seçin</string>
+
+    <string name="remove_app_title">Uygulama listeden kaldırılsın mı?</string>
+    <string name="remove_app_message">%1$s cihazınızda yüklü kalır ve oyun modu ayarları korunur.</string>
+    <string name="remove_app_confirm">Listeden kaldır</string>
+    <string name="add_app_summary">Eklediğiniz bir uygulamayı listeden kaldırmak için uygulamaya dokunup basılı tutun</string>
+
+    <string name="no_games_summary">Oyun bulunamadı. Aşağıdan uygulama ekleyebilirsiniz.</string>
+
+    <string name="app_enable_title">Oyun modu</string>
+    <string name="app_enabled">Açık</string>
+
+    <string name="touch_test_title">Dokunma örnekleme hızını test et</string>
+    <string name="touch_test_game_mode">Oyun modu</string>
+
+    <string name="super_report_title">Yüksek dokunma örnekleme hızı</string>
+    <string name="super_report_summary">Dokunma örnekleme hızını 240 Hz’den 480 Hz’e çıkarır</string>
+
+    <string name="tuning_category_title">Dokunma ayarları</string>
+    <string name="tuning_unavailable_summary">Bu ekran dokunma ayarlarını özelleştirmeyi desteklemiyor.</string>
+    <string name="tune_up_threshold">Parmak kaldırma eşiği</string>
+    <string name="tune_tolerance">Küçük hareketlere tolerans</string>
+    <string name="tune_aim_sensitivity">Nişan alma hassasiyeti</string>
+    <string name="tune_tap_stability">Dokunma kararlılığı</string>
+    <string name="tune_edge_filter">Kenar dokunuşlarını filtreleme</string>
+
+    <string name="expert_mode_title">Hazır profil</string>
+    <string name="expert_mode_summary">Manuel ayarlarınızı değiştirmeden hazır bir profil uygular</string>
+    <string name="expert_preset_title">Dokunma profili</string>
+
+    <string name="debug_title">Dokunma teşhisi</string>
+    <string name="debug_querying">Değerler okunuyor…</string>
+    <string name="debug_refresh">Yenile</string>
+
+    <string name="reset_title">Varsayılana sıfırla</string>
+    <string name="reset_message">Bu uygulamanın oyun modu ayarları sıfırlansın mı? Uygulama için oyun modu kapatılır ve özel ayarlarınız silinir.</string>
+
+    <string name="touch_test_rate">%1$d Hz</string>
+    <string name="touch_test_stats">"En yüksek: %1$d Hz    Ort. (1 sn): %2$d Hz"</string>
+    <string name="touch_test_dragging">Parmağınızı sürüklemeye devam edin…</string>
+    <string name="touch_test_instruction">Ölçmek için dokunup sürükleyin</string>
+
+    <string name="debug_panel_orientation">Ekran yönü</string>
+
+    <string name="debug_mode_title">%1$s (%2$d)</string>
+
+    <string name="debug_mode_values">"Geçerli: %1$s  Varsayılan: %2$s  Min.: %3$s  Maks.: %4$s  Değerler: %5$s"</string>
+</resources>

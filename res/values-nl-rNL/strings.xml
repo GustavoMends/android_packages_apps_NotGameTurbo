@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">NotGameTurbo</string>
+
+    <string name="sysfs_error_title">Aanraakinstellingen niet beschikbaar</string>
+    <string name="sysfs_error_message">De gamemodus kan niet starten. Dit apparaat ondersteunt de vereiste aanraakinstellingen niet of staat geen wijzigingen toe.</string>
+    <string name="retry">Opnieuw proberen</string>
+    <string name="exit">Sluiten</string>
+
+    <string name="games_category_title">Games</string>
+    <string name="custom_category_title">Toegevoegde apps</string>
+
+    <string name="add_app_title">App toevoegen…</string>
+    <string name="add_app_dialog_title">Kies een app</string>
+
+    <string name="remove_app_title">App uit de lijst verwijderen?</string>
+    <string name="remove_app_message">%1$s blijft geïnstalleerd. De instellingen voor de gamemodus blijven bewaard.</string>
+    <string name="remove_app_confirm">Verwijderen</string>
+    <string name="add_app_summary">Houd je vinger op een toegevoegde app om deze uit de lijst te verwijderen</string>
+
+    <string name="no_games_summary">Geen games gevonden. Je kunt hieronder apps toevoegen.</string>
+
+    <string name="app_enable_title">Gamemodus</string>
+    <string name="app_enabled">Aan</string>
+
+    <string name="touch_test_title">Aanraakfrequentie testen</string>
+    <string name="touch_test_game_mode">Gamemodus</string>
+
+    <string name="super_report_title">Hoge aanraakfrequentie</string>
+    <string name="super_report_summary">Verhoogt de frequentie waarmee het scherm aanrakingen registreert van 240 Hz naar 480 Hz</string>
+
+    <string name="tuning_category_title">Aanraakinstellingen</string>
+    <string name="tuning_unavailable_summary">Je kunt de aanraakinstellingen van dit scherm niet aanpassen.</string>
+    <string name="tune_up_threshold">Detectie bij loslaten</string>
+    <string name="tune_tolerance">Tolerantie voor lichte bewegingen</string>
+    <string name="tune_aim_sensitivity">Gevoeligheid bij het richten</string>
+    <string name="tune_tap_stability">Stabiliteit bij tikken</string>
+    <string name="tune_edge_filter">Filter voor aanrakingen aan de rand</string>
+
+    <string name="expert_mode_title">Vooraf ingesteld profiel</string>
+    <string name="expert_mode_summary">Past een profiel toe zonder je handmatige instellingen te wijzigen</string>
+    <string name="expert_preset_title">Aanraakprofiel</string>
+
+    <string name="debug_title">Diagnose van het touchscreen</string>
+    <string name="debug_querying">Waarden uitlezen…</string>
+    <string name="debug_refresh">Vernieuwen</string>
+
+    <string name="reset_title">Standaardinstellingen herstellen</string>
+    <string name="reset_message">Gamemodus voor deze app resetten? De gamemodus gaat uit en je aangepaste instellingen voor deze app worden gewist.</string>
+
+    <string name="touch_test_rate">%1$d Hz</string>
+    <string name="touch_test_stats">"Piek: %1$d Hz    Gem. (1 s): %2$d Hz"</string>
+    <string name="touch_test_dragging">Blijf je vinger bewegen…</string>
+    <string name="touch_test_instruction">Sleep je vinger om te meten</string>
+
+    <string name="debug_panel_orientation">Schermstand</string>
+
+    <string name="debug_mode_title">%1$s (%2$d)</string>
+
+    <string name="debug_mode_values">"Huidig: %1$s  Standaard: %2$s  Min.: %3$s  Max.: %4$s  Waarden: %5$s"</string>
+</resources>

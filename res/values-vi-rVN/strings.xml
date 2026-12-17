@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">NotGameTurbo</string>
+
+    <string name="sysfs_error_title">Không thể điều chỉnh cảm ứng</string>
+    <string name="sysfs_error_message">Không thể dùng chế độ trò chơi vì thiết bị không hỗ trợ hoặc không cho phép thay đổi các cài đặt cảm ứng cần thiết.</string>
+    <string name="retry">Thử lại</string>
+    <string name="exit">Thoát</string>
+
+    <string name="games_category_title">Trò chơi</string>
+    <string name="custom_category_title">Ứng dụng đã thêm</string>
+
+    <string name="add_app_title">Thêm ứng dụng…</string>
+    <string name="add_app_dialog_title">Chọn một ứng dụng</string>
+
+    <string name="remove_app_title">Xoá ứng dụng khỏi danh sách?</string>
+    <string name="remove_app_message">%1$s vẫn được cài đặt. Các tuỳ chỉnh của chế độ trò chơi sẽ được giữ nguyên.</string>
+    <string name="remove_app_confirm">Xoá khỏi danh sách</string>
+    <string name="add_app_summary">Chạm và giữ một ứng dụng đã thêm để xoá ứng dụng đó khỏi danh sách</string>
+
+    <string name="no_games_summary">Không tìm thấy trò chơi nào. Bạn có thể thêm ứng dụng ở bên dưới.</string>
+
+    <string name="app_enable_title">Chế độ trò chơi</string>
+    <string name="app_enabled">Đang bật</string>
+
+    <string name="touch_test_title">Kiểm tra tần số lấy mẫu cảm ứng</string>
+    <string name="touch_test_game_mode">Chế độ trò chơi</string>
+
+    <string name="super_report_title">Tần số lấy mẫu cảm ứng cao</string>
+    <string name="super_report_summary">Tăng tần số lấy mẫu cảm ứng từ 240 Hz lên 480 Hz</string>
+
+    <string name="tuning_category_title">Cài đặt cảm ứng</string>
+    <string name="tuning_unavailable_summary">Màn hình này không hỗ trợ tuỳ chỉnh cảm ứng.</string>
+    <string name="tune_up_threshold">Ngưỡng nhận biết khi nhấc tay</string>
+    <string name="tune_tolerance">Dung sai chuyển động nhỏ</string>
+    <string name="tune_aim_sensitivity">Độ nhạy khi ngắm</string>
+    <string name="tune_tap_stability">Độ ổn định khi nhấn</string>
+    <string name="tune_edge_filter">Lọc thao tác chạm ở mép màn hình</string>
+
+    <string name="expert_mode_title">Cấu hình có sẵn</string>
+    <string name="expert_mode_summary">Áp dụng một cấu hình mà không thay đổi các giá trị bạn đã đặt thủ công</string>
+    <string name="expert_preset_title">Cấu hình cảm ứng</string>
+
+    <string name="debug_title">Chẩn đoán cảm ứng</string>
+    <string name="debug_querying">Đang đọc giá trị…</string>
+    <string name="debug_refresh">Làm mới</string>
+
+    <string name="reset_title">Đặt lại về mặc định</string>
+    <string name="reset_message">Đặt lại chế độ trò chơi cho ứng dụng này? Thao tác này sẽ tắt chế độ trò chơi và xoá các tuỳ chỉnh liên quan.</string>
+
+    <string name="touch_test_rate">%1$d Hz</string>
+    <string name="touch_test_stats">"Đỉnh: %1$d Hz    TB (1 giây): %2$d Hz"</string>
+    <string name="touch_test_dragging">Tiếp tục di ngón tay…</string>
+    <string name="touch_test_instruction">Chạm và kéo để đo</string>
+
+    <string name="debug_panel_orientation">Hướng màn hình</string>
+
+    <string name="debug_mode_title">%1$s (%2$d)</string>
+
+    <string name="debug_mode_values">"Hiện tại: %1$s  Mặc định: %2$s  Tối thiểu: %3$s  Tối đa: %4$s  Các giá trị: %5$s"</string>
+</resources>

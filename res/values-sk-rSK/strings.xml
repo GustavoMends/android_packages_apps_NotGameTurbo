@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">NotGameTurbo</string>
+
+    <string name="sysfs_error_title">Nastavenia dotyku nie sú k dispozícii</string>
+    <string name="sysfs_error_message">Herný režim sa nedá spustiť. Zariadenie nepodporuje potrebné nastavenia dotyku alebo ich neumožňuje zmeniť.</string>
+    <string name="retry">Skúsiť znova</string>
+    <string name="exit">Ukončiť</string>
+
+    <string name="games_category_title">Hry</string>
+    <string name="custom_category_title">Pridané aplikácie</string>
+
+    <string name="add_app_title">Pridať aplikáciu…</string>
+    <string name="add_app_dialog_title">Vyberte aplikáciu</string>
+
+    <string name="remove_app_title">Odstrániť aplikáciu zo zoznamu?</string>
+    <string name="remove_app_message">Aplikácia %1$s zostane nainštalovaná a zachová si nastavenia herného režimu.</string>
+    <string name="remove_app_confirm">Odstrániť</string>
+    <string name="add_app_summary">Ak chcete pridanú aplikáciu odstrániť zo zoznamu, pridržte ju</string>
+
+    <string name="no_games_summary">Nenašli sa žiadne hry. Aplikácie môžete pridať nižšie.</string>
+
+    <string name="app_enable_title">Herný režim</string>
+    <string name="app_enabled">Zapnutý</string>
+
+    <string name="touch_test_title">Test frekvencie snímania dotykov</string>
+    <string name="touch_test_game_mode">Herný režim</string>
+
+    <string name="super_report_title">Vysoká frekvencia snímania</string>
+    <string name="super_report_summary">Zvýši frekvenciu snímania dotykov z 240 Hz na 480 Hz</string>
+
+    <string name="tuning_category_title">Nastavenia dotyku</string>
+    <string name="tuning_unavailable_summary">Táto obrazovka neumožňuje prispôsobiť nastavenia dotyku.</string>
+    <string name="tune_up_threshold">Prah detekcie zdvihnutia prsta</string>
+    <string name="tune_tolerance">Tolerancia drobných pohybov</string>
+    <string name="tune_aim_sensitivity">Citlivosť mierenia</string>
+    <string name="tune_tap_stability">Stabilita klepnutí</string>
+    <string name="tune_edge_filter">Filtrovanie dotykov na okrajoch</string>
+
+    <string name="expert_mode_title">Pripravený profil</string>
+    <string name="expert_mode_summary">Použije profil bez zmeny manuálnych nastavení</string>
+    <string name="expert_preset_title">Profil dotyku</string>
+
+    <string name="debug_title">Diagnostika dotyku</string>
+    <string name="debug_querying">Načítavajú sa hodnoty…</string>
+    <string name="debug_refresh">Obnoviť</string>
+
+    <string name="reset_title">Obnoviť predvolené nastavenia</string>
+    <string name="reset_message">Obnoviť nastavenia herného režimu pre túto aplikáciu? Herný režim sa vypne a vaše úpravy sa odstránia.</string>
+
+    <string name="touch_test_rate">%1$d Hz</string>
+    <string name="touch_test_stats">"Max.: %1$d Hz    Priemer (1 s): %2$d Hz"</string>
+    <string name="touch_test_dragging">Ďalej posúvajte prst…</string>
+    <string name="touch_test_instruction">Potiahnutím prsta spustíte meranie</string>
+
+    <string name="debug_panel_orientation">Orientácia obrazovky</string>
+
+    <string name="debug_mode_title">%1$s (%2$d)</string>
+
+    <string name="debug_mode_values">"Aktuálna: %1$s  Predvolená: %2$s  Min.: %3$s  Max.: %4$s  Hodnoty: %5$s"</string>
+</resources>

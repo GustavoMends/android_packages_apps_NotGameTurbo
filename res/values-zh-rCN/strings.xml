@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">NotGameTurbo</string>
+
+    <string name="sysfs_error_title">触控设置不可用</string>
+    <string name="sysfs_error_message">此设备不支持游戏模式所需的触控设置，或不允许修改这些设置，因此无法使用游戏模式。</string>
+    <string name="retry">重试</string>
+    <string name="exit">退出</string>
+
+    <string name="games_category_title">游戏</string>
+    <string name="custom_category_title">已添加的应用</string>
+
+    <string name="add_app_title">添加应用…</string>
+    <string name="add_app_dialog_title">选择应用</string>
+
+    <string name="remove_app_title">要从列表中移除应用吗？</string>
+    <string name="remove_app_message">移除后，%1$s 仍会保留在设备上，其游戏模式设置也会保留。</string>
+    <string name="remove_app_confirm">移除</string>
+    <string name="add_app_summary">长按已添加的应用即可将其从列表中移除</string>
+
+    <string name="no_games_summary">未找到游戏。你可以在下方手动添加应用。</string>
+
+    <string name="app_enable_title">游戏模式</string>
+    <string name="app_enabled">已开启</string>
+
+    <string name="touch_test_title">测试触控采样率</string>
+    <string name="touch_test_game_mode">游戏模式</string>
+
+    <string name="super_report_title">高触控采样率</string>
+    <string name="super_report_summary">将触控采样率从 240 Hz 提高到 480 Hz</string>
+
+    <string name="tuning_category_title">触控设置</string>
+    <string name="tuning_unavailable_summary">此屏幕不支持自定义触控设置。</string>
+    <string name="tune_up_threshold">抬指检测阈值</string>
+    <string name="tune_tolerance">抖动容差</string>
+    <string name="tune_aim_sensitivity">瞄准灵敏度</string>
+    <string name="tune_tap_stability">点按稳定性</string>
+    <string name="tune_edge_filter">边缘防误触</string>
+
+    <string name="expert_mode_title">预设方案</string>
+    <string name="expert_mode_summary">应用预设方案，同时保留手动设置的值</string>
+    <string name="expert_preset_title">触控方案</string>
+
+    <string name="debug_title">触控诊断</string>
+    <string name="debug_querying">正在读取数值…</string>
+    <string name="debug_refresh">刷新</string>
+
+    <string name="reset_title">恢复默认设置</string>
+    <string name="reset_message">要重置此应用的游戏模式设置吗？此应用的游戏模式将关闭，自定义的游戏模式设置也会被清除。</string>
+
+    <string name="touch_test_rate">%1$d Hz</string>
+    <string name="touch_test_stats">"峰值：%1$d Hz    平均值（1 秒）：%2$d Hz"</string>
+    <string name="touch_test_dragging">请继续滑动手指…</string>
+    <string name="touch_test_instruction">在屏幕上滑动手指即可测量</string>
+
+    <string name="debug_panel_orientation">屏幕方向</string>
+
+    <string name="debug_mode_title">%1$s (%2$d)</string>
+
+    <string name="debug_mode_values">"当前值：%1$s  默认值：%2$s  最小值：%3$s  最大值：%4$s  可选值：%5$s"</string>
+</resources>

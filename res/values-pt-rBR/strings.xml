@@ -35,9 +35,11 @@
     <string name="debug_refresh">Atualizar</string>
     <string name="reset_title">Restaurar padrões</string>
     <string name="reset_message">Restaurar os padrões deste app? O modo de jogo será desativado e os ajustes personalizados serão excluídos.</string>
+    <string name="touch_test_rate">%1$d Hz</string>
     <string name="touch_test_stats">"Pico: %1$d Hz    Média (1 s): %2$d Hz"</string>
     <string name="touch_test_dragging">Continue deslizando o dedo…</string>
     <string name="touch_test_instruction">Toque e deslize para medir</string>
     <string name="debug_panel_orientation">Orientação da tela</string>
+    <string name="debug_mode_title">%1$s (%2$d)</string>
     <string name="debug_mode_values">"Atual: %1$s  Padrão: %2$s  Mín: %3$s  Máx: %4$s  Valores: %5$s"</string>
 </resources>

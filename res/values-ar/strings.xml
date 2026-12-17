@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">NotGameTurbo</string>
+
+    <string name="sysfs_error_title">إعدادات اللمس غير متاحة</string>
+    <string name="sysfs_error_message">يتعذّر تشغيل وضع الألعاب لأنّ الجهاز لا يتيح إعدادات اللمس المطلوبة أو لا يسمح بتغييرها.</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="exit">خروج</string>
+
+    <string name="games_category_title">الألعاب</string>
+    <string name="custom_category_title">التطبيقات المُضافة</string>
+
+    <string name="add_app_title">إضافة تطبيق…</string>
+    <string name="add_app_dialog_title">اختيار تطبيق</string>
+
+    <string name="remove_app_title">إزالة التطبيق من القائمة؟</string>
+    <string name="remove_app_message">سيبقى تطبيق \u2068%1$s\u2069 مثبّتًا وستُحفظ إعدادات وضع الألعاب الخاصة به.</string>
+    <string name="remove_app_confirm">إزالة</string>
+    <string name="add_app_summary">لإزالة تطبيق أضفته إلى القائمة، انقر عليه مع الاستمرار</string>
+
+    <string name="no_games_summary">لم يتم العثور على ألعاب. يمكنك إضافة تطبيقات أدناه.</string>
+
+    <string name="app_enable_title">وضع الألعاب</string>
+    <string name="app_enabled">مفعّل</string>
+
+    <string name="touch_test_title">اختبار معدّل أخذ عيّنات اللمس</string>
+    <string name="touch_test_game_mode">وضع الألعاب</string>
+
+    <string name="super_report_title">معدّل مرتفع لأخذ عيّنات اللمس</string>
+    <string name="super_report_summary">يرفع معدّل تسجيل اللمسات من 240 إلى 480 هرتز</string>
+
+    <string name="tuning_category_title">إعدادات اللمس</string>
+    <string name="tuning_unavailable_summary">لا تتيح هذه الشاشة تخصيص إعدادات اللمس.</string>
+    <string name="tune_up_threshold">حدّ رصد رفع الإصبع</string>
+    <string name="tune_tolerance">تجاهل الحركات الطفيفة</string>
+    <string name="tune_aim_sensitivity">حساسية التصويب</string>
+    <string name="tune_tap_stability">ثبات النقر</string>
+    <string name="tune_edge_filter">تصفية اللمسات عند الحواف</string>
+
+    <string name="expert_mode_title">إعدادات مُسبقة</string>
+    <string name="expert_mode_summary">يطبّق مجموعة جاهزة من الإعدادات بدون تغيير القيم اليدوية</string>
+    <string name="expert_preset_title">نمط اللمس</string>
+
+    <string name="debug_title">تشخيص اللمس</string>
+    <string name="debug_querying">جارٍ قراءة القيم…</string>
+    <string name="debug_refresh">تحديث</string>
+
+    <string name="reset_title">استعادة الإعدادات التلقائية</string>
+    <string name="reset_message">هل تريد إعادة ضبط وضع الألعاب لهذا التطبيق؟ سيتم إيقاف وضع الألعاب ومحو إعداداته المخصّصة لهذا التطبيق.</string>
+
+    <string name="touch_test_rate">%1$d هرتز</string>
+    <string name="touch_test_stats">"الذروة: %1$d هرتز    المتوسط (ثانية): %2$d هرتز"</string>
+    <string name="touch_test_dragging">واصِل سحب إصبعك…</string>
+    <string name="touch_test_instruction">المس الشاشة واسحب إصبعك للقياس</string>
+
+    <string name="debug_panel_orientation">اتجاه الشاشة</string>
+
+    <string name="debug_mode_title">%1$s (%2$d)</string>
+
+    <string name="debug_mode_values">"الحالي: \u2068%1$s\u2069  التلقائي: \u2068%2$s\u2069  الحد الأدنى: \u2068%3$s\u2069  الحد الأقصى: \u2068%4$s\u2069  القيم: \u2068%5$s\u2069"</string>
+</resources>

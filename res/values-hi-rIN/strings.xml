@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">NotGameTurbo</string>
+
+    <string name="sysfs_error_title">टच की सेटिंग उपलब्ध नहीं हैं</string>
+    <string name="sysfs_error_message">गेम मोड शुरू नहीं हो सका. इस डिवाइस पर टच की ज़रूरी सेटिंग उपलब्ध नहीं हैं या उन्हें बदलने की अनुमति नहीं है.</string>
+    <string name="retry">फिर से कोशिश करें</string>
+    <string name="exit">बाहर निकलें</string>
+
+    <string name="games_category_title">गेम</string>
+    <string name="custom_category_title">जोड़े गए ऐप्लिकेशन</string>
+
+    <string name="add_app_title">ऐप्लिकेशन जोड़ें…</string>
+    <string name="add_app_dialog_title">कोई ऐप्लिकेशन चुनें</string>
+
+    <string name="remove_app_title">ऐप्लिकेशन को सूची से हटाएं?</string>
+    <string name="remove_app_message">%1$s इंस्टॉल रहेगा और इसके गेम मोड की सेटिंग नहीं बदलेंगी.</string>
+    <string name="remove_app_confirm">हटाएं</string>
+    <string name="add_app_summary">जोड़े गए किसी ऐप्लिकेशन को सूची से हटाने के लिए, उसे दबाकर रखें</string>
+
+    <string name="no_games_summary">कोई गेम नहीं मिला. नीचे ऐप्लिकेशन जोड़े जा सकते हैं.</string>
+
+    <string name="app_enable_title">गेम मोड</string>
+    <string name="app_enabled">चालू है</string>
+
+    <string name="touch_test_title">टच सैंपलिंग रेट की जांच करें</string>
+    <string name="touch_test_game_mode">गेम मोड</string>
+
+    <string name="super_report_title">तेज़ टच सैंपलिंग</string>
+    <string name="super_report_summary">टच सैंपलिंग रेट को 240 Hz से बढ़ाकर 480 Hz करता है</string>
+
+    <string name="tuning_category_title">टच की सेटिंग</string>
+    <string name="tuning_unavailable_summary">इस स्क्रीन पर टच की सेटिंग नहीं बदली जा सकतीं.</string>
+    <string name="tune_up_threshold">उंगली उठने का पता लगाने की सीमा</string>
+    <string name="tune_tolerance">हल्की हलचल को अनदेखा करने की सीमा</string>
+    <string name="tune_aim_sensitivity">निशाना लगाने की संवेदनशीलता</string>
+    <string name="tune_tap_stability">टैप की स्थिरता</string>
+    <string name="tune_edge_filter">किनारों पर होने वाले टच का फ़िल्टर</string>
+
+    <string name="expert_mode_title">प्रीसेट प्रोफ़ाइल</string>
+    <string name="expert_mode_summary">आपकी मैन्युअल सेटिंग बदले बिना, पहले से तैयार प्रोफ़ाइल लागू होती है</string>
+    <string name="expert_preset_title">टच प्रोफ़ाइल</string>
+
+    <string name="debug_title">टच की जांच</string>
+    <string name="debug_querying">वैल्यू पढ़ी जा रही हैं…</string>
+    <string name="debug_refresh">रीफ़्रेश करें</string>
+
+    <string name="reset_title">डिफ़ॉल्ट सेटिंग बहाल करें</string>
+    <string name="reset_message">इस ऐप्लिकेशन के लिए गेम मोड रीसेट करें? गेम मोड बंद हो जाएगा और इस ऐप्लिकेशन के लिए गेम मोड की कस्टम सेटिंग हट जाएंगी.</string>
+
+    <string name="touch_test_rate">%1$d Hz</string>
+    <string name="touch_test_stats">"अधिकतम: %1$d Hz    औसत (1 सेकंड): %2$d Hz"</string>
+    <string name="touch_test_dragging">उंगली खिसकाते रहें…</string>
+    <string name="touch_test_instruction">मापने के लिए स्क्रीन पर उंगली खिसकाएं</string>
+
+    <string name="debug_panel_orientation">स्क्रीन का ओरिएंटेशन</string>
+
+    <string name="debug_mode_title">%1$s (%2$d)</string>
+
+    <string name="debug_mode_values">"मौजूदा: %1$s  डिफ़ॉल्ट: %2$s  कम से कम: %3$s  ज़्यादा से ज़्यादा: %4$s  वैल्यू: %5$s"</string>
+</resources>

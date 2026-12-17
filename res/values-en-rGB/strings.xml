@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">NotGameTurbo</string>
+
+    <string name="sysfs_error_title">Touch settings unavailable</string>
+    <string name="sysfs_error_message">Game mode can’t start. The required touch settings are missing or can’t be changed.</string>
+    <string name="retry">Try again</string>
+    <string name="exit">Exit</string>
+
+    <string name="games_category_title">Games</string>
+    <string name="custom_category_title">Added apps</string>
+
+    <string name="add_app_title">Add app…</string>
+    <string name="add_app_dialog_title">Choose an app</string>
+
+    <string name="remove_app_title">Remove app from list?</string>
+    <string name="remove_app_message">%1$s will stay installed and keep its game mode settings.</string>
+    <string name="remove_app_confirm">Remove</string>
+    <string name="add_app_summary">Touch and hold an app you’ve added to remove it from the list</string>
+
+    <string name="no_games_summary">No games found. You can add apps below.</string>
+
+    <string name="app_enable_title">Game mode</string>
+    <string name="app_enabled">On</string>
+
+    <string name="touch_test_title">Test touch sampling rate</string>
+    <string name="touch_test_game_mode">Game mode</string>
+
+    <string name="super_report_title">High touch sampling rate</string>
+    <string name="super_report_summary">Registers touches at 480 Hz instead of 240 Hz</string>
+
+    <string name="tuning_category_title">Touch settings</string>
+    <string name="tuning_unavailable_summary">This touchscreen doesn’t support custom touch settings.</string>
+    <string name="tune_up_threshold">Finger lift detection</string>
+    <string name="tune_tolerance">Tolerance for small movements</string>
+    <string name="tune_aim_sensitivity">Aim sensitivity</string>
+    <string name="tune_tap_stability">Tap stability</string>
+    <string name="tune_edge_filter">Edge touch rejection</string>
+
+    <string name="expert_mode_title">Preset touch controls</string>
+    <string name="expert_mode_summary">Uses a built-in profile without changing your manual settings</string>
+    <string name="expert_preset_title">Touch profile</string>
+
+    <string name="debug_title">Touch diagnostics</string>
+    <string name="debug_querying">Reading values…</string>
+    <string name="debug_refresh">Refresh</string>
+
+    <string name="reset_title">Reset to defaults</string>
+    <string name="reset_message">Reset this app’s game mode settings? This turns off game mode for this app and clears your customisations.</string>
+
+    <string name="touch_test_rate">%1$d Hz</string>
+    <string name="touch_test_stats">"Peak: %1$d Hz    Avg (1 s): %2$d Hz"</string>
+    <string name="touch_test_dragging">Keep dragging your finger…</string>
+    <string name="touch_test_instruction">Touch and drag to measure</string>
+
+    <string name="debug_panel_orientation">Screen orientation</string>
+
+    <string name="debug_mode_title">%1$s (%2$d)</string>
+
+    <string name="debug_mode_values">"Current: %1$s  Default: %2$s  Min: %3$s  Max: %4$s  Values: %5$s"</string>
+</resources>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">NotGameTurbo</string>
+
+    <string name="sysfs_error_title">টাচ সেটিংস উপলভ্য নয়</string>
+    <string name="sysfs_error_message">গেম মোড চালু করা যাচ্ছে না। এই ডিভাইসে প্রয়োজনীয় টাচ সেটিংস নেই বা সেগুলি পরিবর্তন করার অনুমতি নেই।</string>
+    <string name="retry">আবার চেষ্টা করুন</string>
+    <string name="exit">বেরিয়ে আসুন</string>
+
+    <string name="games_category_title">গেম</string>
+    <string name="custom_category_title">যোগ করা অ্যাপ</string>
+
+    <string name="add_app_title">অ্যাপ যোগ করুন…</string>
+    <string name="add_app_dialog_title">একটি অ্যাপ বেছে নিন</string>
+
+    <string name="remove_app_title">তালিকা থেকে অ্যাপটি সরাবেন?</string>
+    <string name="remove_app_message">%1$s ইনস্টল করা থাকবে এবং এর গেম মোড সেটিংস বদলাবে না।</string>
+    <string name="remove_app_confirm">সরিয়ে দিন</string>
+    <string name="add_app_summary">যোগ করা কোনও অ্যাপ তালিকা থেকে সরাতে সেটি টাচ করে ধরে রাখুন</string>
+
+    <string name="no_games_summary">কোনও গেম পাওয়া যায়নি। নিচে অ্যাপ যোগ করতে পারেন।</string>
+
+    <string name="app_enable_title">গেম মোড</string>
+    <string name="app_enabled">চালু আছে</string>
+
+    <string name="touch_test_title">টাচ স্যাম্পলিং রেট পরীক্ষা করুন</string>
+    <string name="touch_test_game_mode">গেম মোড</string>
+
+    <string name="super_report_title">বেশি টাচ স্যাম্পলিং রেট</string>
+    <string name="super_report_summary">টাচ স্যাম্পলিং রেট ২৪০ Hz থেকে বাড়িয়ে ৪৮০ Hz করে</string>
+
+    <string name="tuning_category_title">টাচ সেটিংস</string>
+    <string name="tuning_unavailable_summary">এই স্ক্রিনে টাচ সেটিংস পরিবর্তন করা যায় না।</string>
+    <string name="tune_up_threshold">আঙুল তোলা শনাক্ত করার সীমা</string>
+    <string name="tune_tolerance">সামান্য নড়াচড়া উপেক্ষা করার সীমা</string>
+    <string name="tune_aim_sensitivity">নিশানা করার সংবেদনশীলতা</string>
+    <string name="tune_tap_stability">ট্যাপের স্থিরতা</string>
+    <string name="tune_edge_filter">স্ক্রিনের কিনারায় টাচ ফিল্টার</string>
+
+    <string name="expert_mode_title">প্রিসেট প্রোফাইল</string>
+    <string name="expert_mode_summary">আপনার ম্যানুয়াল সেটিংস না বদলে আগে থেকে তৈরি প্রোফাইল প্রয়োগ করে</string>
+    <string name="expert_preset_title">টাচ প্রোফাইল</string>
+
+    <string name="debug_title">টাচ ডায়াগনস্টিকস</string>
+    <string name="debug_querying">মান পড়া হচ্ছে…</string>
+    <string name="debug_refresh">রিফ্রেশ করুন</string>
+
+    <string name="reset_title">ডিফল্ট সেটিংস ফিরিয়ে আনুন</string>
+    <string name="reset_message">এই অ্যাপের গেম মোড রিসেট করবেন? এই অ্যাপের জন্য গেম মোড বন্ধ হয়ে যাবে এবং গেম মোডের কাস্টম সেটিংস মুছে যাবে।</string>
+
+    <string name="touch_test_rate">%1$d Hz</string>
+    <string name="touch_test_stats">"সর্বোচ্চ: %1$d Hz    গড় (১ সে.): %2$d Hz"</string>
+    <string name="touch_test_dragging">আঙুল টানতে থাকুন…</string>
+    <string name="touch_test_instruction">মাপতে স্ক্রিনে আঙুল টানুন</string>
+
+    <string name="debug_panel_orientation">স্ক্রিনের ওরিয়েন্টেশন</string>
+
+    <string name="debug_mode_title">%1$s (%2$d)</string>
+
+    <string name="debug_mode_values">"বর্তমান: %1$s  ডিফল্ট: %2$s  সর্বনিম্ন: %3$s  সর্বোচ্চ: %4$s  মান: %5$s"</string>
+</resources>

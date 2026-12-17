@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">NotGameTurbo</string>
+
+    <string name="sysfs_error_title">Налаштування дотиків недоступні</string>
+    <string name="sysfs_error_message">Не вдалося запустити ігровий режим. Пристрій не підтримує потрібних налаштувань дотиків або не дозволяє їх змінювати.</string>
+    <string name="retry">Повторити</string>
+    <string name="exit">Вийти</string>
+
+    <string name="games_category_title">Ігри</string>
+    <string name="custom_category_title">Мій список</string>
+
+    <string name="add_app_title">Додати до списку…</string>
+    <string name="add_app_dialog_title">Виберіть додаток</string>
+
+    <string name="remove_app_title">Вилучити додаток зі списку?</string>
+    <string name="remove_app_message">Додаток %1$s залишиться на пристрої. Налаштування ігрового режиму збережуться.</string>
+    <string name="remove_app_confirm">Вилучити</string>
+    <string name="add_app_summary">Щоб вилучити додаток із цього списку, натисніть і втримуйте його</string>
+
+    <string name="no_games_summary">Ігор не знайдено. Нижче можна поповнити список вручну.</string>
+
+    <string name="app_enable_title">Ігровий режим</string>
+    <string name="app_enabled">Увімкнено</string>
+
+    <string name="touch_test_title">Частота опитування сенсора</string>
+    <string name="touch_test_game_mode">Ігровий режим</string>
+
+    <string name="super_report_title">Висока частота опитування</string>
+    <string name="super_report_summary">Збільшує частоту опитування сенсора з 240 до 480 Гц</string>
+
+    <string name="tuning_category_title">Налаштування дотиків</string>
+    <string name="tuning_unavailable_summary">Цей екран не підтримує налаштування дотиків.</string>
+    <string name="tune_up_threshold">Поріг відриву пальця</string>
+    <string name="tune_tolerance">Допуск дрібних рухів</string>
+    <string name="tune_aim_sensitivity">Чутливість прицілу</string>
+    <string name="tune_tap_stability">Стабільність натискань</string>
+    <string name="tune_edge_filter">Фільтрування дотиків по краях</string>
+
+    <string name="expert_mode_title">Готовий профіль</string>
+    <string name="expert_mode_summary">Застосовує профіль і зберігає задані вручну значення</string>
+    <string name="expert_preset_title">Профіль дотиків</string>
+
+    <string name="debug_title">Діагностика дотиків</string>
+    <string name="debug_querying">Зчитування значень…</string>
+    <string name="debug_refresh">Оновити</string>
+
+    <string name="reset_title">Скинути налаштування</string>
+    <string name="reset_message">Скинути налаштування ігрового режиму для цього додатка? Ігровий режим вимкнеться, а ваші зміни буде скасовано.</string>
+
+    <string name="touch_test_rate">%1$d Гц</string>
+    <string name="touch_test_stats">"Пік: %1$d Гц    Сер. (1 с): %2$d Гц"</string>
+    <string name="touch_test_dragging">Продовжуйте рухати пальцем…</string>
+    <string name="touch_test_instruction">Для вимірювання проведіть пальцем</string>
+
+    <string name="debug_panel_orientation">Орієнтація екрана</string>
+
+    <string name="debug_mode_title">%1$s (%2$d)</string>
+
+    <string name="debug_mode_values">"Поточне: %1$s  За умовчанням: %2$s  Мін.: %3$s  Макс.: %4$s  Значення: %5$s"</string>
+</resources>

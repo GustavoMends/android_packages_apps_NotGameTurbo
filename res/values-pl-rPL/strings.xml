@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">NotGameTurbo</string>
+
+    <string name="sysfs_error_title">Ustawienia dotyku są niedostępne</string>
+    <string name="sysfs_error_message">Nie można uruchomić trybu gry. Urządzenie nie obsługuje wymaganych ustawień dotyku lub nie pozwala ich zmienić.</string>
+    <string name="retry">Spróbuj ponownie</string>
+    <string name="exit">Zakończ</string>
+
+    <string name="games_category_title">Gry</string>
+    <string name="custom_category_title">Dodane aplikacje</string>
+
+    <string name="add_app_title">Dodaj aplikację…</string>
+    <string name="add_app_dialog_title">Wybierz aplikację</string>
+
+    <string name="remove_app_title">Usunąć aplikację z listy?</string>
+    <string name="remove_app_message">Aplikacja %1$s pozostanie na urządzeniu i zachowa ustawienia trybu gry.</string>
+    <string name="remove_app_confirm">Usuń</string>
+    <string name="add_app_summary">Naciśnij i przytrzymaj dodaną aplikację, aby usunąć ją z listy</string>
+
+    <string name="no_games_summary">Nie znaleziono gier. Poniżej możesz dodać aplikacje.</string>
+
+    <string name="app_enable_title">Tryb gry</string>
+    <string name="app_enabled">Włączony</string>
+
+    <string name="touch_test_title">Test próbkowania dotyku</string>
+    <string name="touch_test_game_mode">Tryb gry</string>
+
+    <string name="super_report_title">Szybkie próbkowanie dotyku</string>
+    <string name="super_report_summary">Zwiększa częstotliwość próbkowania dotyku z 240 Hz do 480 Hz</string>
+
+    <string name="tuning_category_title">Ustawienia dotyku</string>
+    <string name="tuning_unavailable_summary">Ten ekran nie pozwala na zmianę ustawień dotyku.</string>
+    <string name="tune_up_threshold">Wykrywanie oderwania palca</string>
+    <string name="tune_tolerance">Tolerancja drobnych ruchów</string>
+    <string name="tune_aim_sensitivity">Czułość celowania</string>
+    <string name="tune_tap_stability">Stabilność stuknięć</string>
+    <string name="tune_edge_filter">Filtrowanie dotyku na krawędziach</string>
+
+    <string name="expert_mode_title">Gotowy profil</string>
+    <string name="expert_mode_summary">Stosuje profil bez zmiany ustawień wprowadzonych ręcznie</string>
+    <string name="expert_preset_title">Profil dotyku</string>
+
+    <string name="debug_title">Diagnostyka dotyku</string>
+    <string name="debug_querying">Odczytywanie wartości…</string>
+    <string name="debug_refresh">Odśwież</string>
+
+    <string name="reset_title">Przywróć ustawienia domyślne</string>
+    <string name="reset_message">Zresetować tryb gry dla tej aplikacji? Tryb gry zostanie wyłączony, a Twoje zmiany cofnięte.</string>
+
+    <string name="touch_test_rate">%1$d Hz</string>
+    <string name="touch_test_stats">"Maks.: %1$d Hz    Śr. (1 s): %2$d Hz"</string>
+    <string name="touch_test_dragging">Przesuwaj palec dalej…</string>
+    <string name="touch_test_instruction">Przesuń palcem, aby zmierzyć</string>
+
+    <string name="debug_panel_orientation">Orientacja ekranu</string>
+
+    <string name="debug_mode_title">%1$s (%2$d)</string>
+
+    <string name="debug_mode_values">"Bieżąca: %1$s  Domyślna: %2$s  Min.: %3$s  Maks.: %4$s  Wartości: %5$s"</string>
+</resources>

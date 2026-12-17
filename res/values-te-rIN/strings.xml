@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">NotGameTurbo</string>
+
+    <string name="sysfs_error_title">టచ్ సెట్టింగ్‌లు అందుబాటులో లేవు</string>
+    <string name="sysfs_error_message">గేమ్ మోడ్‌ను ప్రారంభించలేము. ఈ పరికరంలో అవసరమైన టచ్ సెట్టింగ్‌లు లేవు లేదా వాటిని మార్చడానికి అనుమతి లేదు.</string>
+    <string name="retry">మళ్లీ ప్రయత్నించండి</string>
+    <string name="exit">నిష్క్రమించండి</string>
+
+    <string name="games_category_title">గేమ్‌లు</string>
+    <string name="custom_category_title">జోడించిన యాప్‌లు</string>
+
+    <string name="add_app_title">యాప్‌ను జోడించండి…</string>
+    <string name="add_app_dialog_title">యాప్‌ను ఎంచుకోండి</string>
+
+    <string name="remove_app_title">లిస్ట్ నుండి యాప్‌ను తీసివేయాలా?</string>
+    <string name="remove_app_message">%1$s మీ పరికరంలోనే ఉంటుంది. దాని గేమ్ మోడ్ సెట్టింగ్‌లు మారవు.</string>
+    <string name="remove_app_confirm">తీసివేయండి</string>
+    <string name="add_app_summary">మీరు జోడించిన యాప్‌ను లిస్ట్ నుండి తీసివేయడానికి దాన్ని నొక్కి పట్టుకోండి</string>
+
+    <string name="no_games_summary">గేమ్‌లు ఏవీ కనుగొనబడలేదు. మీరు కింద యాప్‌లను జోడించవచ్చు.</string>
+
+    <string name="app_enable_title">గేమ్ మోడ్</string>
+    <string name="app_enabled">ఆన్‌లో ఉంది</string>
+
+    <string name="touch_test_title">టచ్ శాంప్లింగ్ రేట్‌ను పరీక్షించండి</string>
+    <string name="touch_test_game_mode">గేమ్ మోడ్</string>
+
+    <string name="super_report_title">అధిక టచ్ శాంప్లింగ్ రేట్</string>
+    <string name="super_report_summary">టచ్ శాంప్లింగ్ రేట్‌ను 240 Hz నుండి 480 Hzకి పెంచుతుంది</string>
+
+    <string name="tuning_category_title">టచ్ సెట్టింగ్‌లు</string>
+    <string name="tuning_unavailable_summary">ఈ స్క్రీన్‌లో టచ్ సెట్టింగ్‌లను మార్చలేరు.</string>
+    <string name="tune_up_threshold">వేలు ఎత్తినట్లు గుర్తించే పరిమితి</string>
+    <string name="tune_tolerance">చిన్న కదలికల పరిమితి</string>
+    <string name="tune_aim_sensitivity">గురి పెట్టేటప్పుడు సున్నితత్వం</string>
+    <string name="tune_tap_stability">ట్యాప్ స్థిరత్వం</string>
+    <string name="tune_edge_filter">స్క్రీన్ అంచుల్లో టచ్‌ల ఫిల్టర్</string>
+
+    <string name="expert_mode_title">ప్రీసెట్ ప్రొఫైల్</string>
+    <string name="expert_mode_summary">మీరు సెట్ చేసిన విలువలను మార్చకుండా ముందే సిద్ధం చేసిన ప్రొఫైల్‌ను వర్తింపజేస్తుంది</string>
+    <string name="expert_preset_title">టచ్ ప్రొఫైల్</string>
+
+    <string name="debug_title">టచ్ డయాగ్నస్టిక్స్</string>
+    <string name="debug_querying">విలువలను చదువుతోంది…</string>
+    <string name="debug_refresh">రిఫ్రెష్ చేయండి</string>
+
+    <string name="reset_title">డిఫాల్ట్ సెట్టింగ్‌లకు రీసెట్ చేయండి</string>
+    <string name="reset_message">ఈ యాప్‌కు గేమ్ మోడ్‌ను రీసెట్ చేయాలా? గేమ్ మోడ్ ఆఫ్ అవుతుంది. దాని కస్టమ్ సెట్టింగ్‌లు తొలగించబడతాయి.</string>
+
+    <string name="touch_test_rate">%1$d Hz</string>
+    <string name="touch_test_stats">"గరిష్ఠం: %1$d Hz    సగటు (1 సె.): %2$d Hz"</string>
+    <string name="touch_test_dragging">వేలిని కదుపుతూ ఉండండి…</string>
+    <string name="touch_test_instruction">కొలవడానికి టచ్ చేసి లాగండి</string>
+
+    <string name="debug_panel_orientation">స్క్రీన్ ఓరియంటేషన్</string>
+
+    <string name="debug_mode_title">%1$s (%2$d)</string>
+
+    <string name="debug_mode_values">"ప్రస్తుత విలువ: %1$s  డిఫాల్ట్: %2$s  కనిష్ఠం: %3$s  గరిష్ఠం: %4$s  విలువలు: %5$s"</string>
+</resources>

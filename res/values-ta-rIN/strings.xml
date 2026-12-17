@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">NotGameTurbo</string>
+
+    <string name="sysfs_error_title">தொடு அமைப்புகள் கிடைக்கவில்லை</string>
+    <string name="sysfs_error_message">கேம் பயன்முறையைத் தொடங்க முடியவில்லை. தேவையான தொடு அமைப்புகளை இந்தச் சாதனம் ஆதரிக்கவில்லை அல்லது அவற்றை மாற்ற அனுமதிக்கவில்லை.</string>
+    <string name="retry">மீண்டும் முயல்க</string>
+    <string name="exit">வெளியேறு</string>
+
+    <string name="games_category_title">கேம்கள்</string>
+    <string name="custom_category_title">சேர்த்த ஆப்ஸ்</string>
+
+    <string name="add_app_title">ஆப்ஸைச் சேர்…</string>
+    <string name="add_app_dialog_title">ஓர் ஆப்ஸைத் தேர்வுசெய்யவும்</string>
+
+    <string name="remove_app_title">பட்டியலில் இருந்து ஆப்ஸை அகற்றவா?</string>
+    <string name="remove_app_message">%1$s சாதனத்திலேயே இருக்கும். அதன் கேம் பயன்முறை அமைப்புகளும் மாறாது.</string>
+    <string name="remove_app_confirm">அகற்று</string>
+    <string name="add_app_summary">ஆப்ஸைப் பட்டியலில் இருந்து அகற்ற அதைத் தொட்டுப் பிடித்திருக்கவும்</string>
+
+    <string name="no_games_summary">கேம்கள் எதுவும் கண்டறியப்படவில்லை. கீழே ஆப்ஸைச் சேர்க்கலாம்.</string>
+
+    <string name="app_enable_title">கேம் பயன்முறை</string>
+    <string name="app_enabled">ஆனில் உள்ளது</string>
+
+    <string name="touch_test_title">டச் சாம்ப்ளிங் சோதனை</string>
+    <string name="touch_test_game_mode">கேம் பயன்முறை</string>
+
+    <string name="super_report_title">அதிக டச் சாம்ப்ளிங் விகிதம்</string>
+    <string name="super_report_summary">தொடுதலைப் பதிவு செய்யும் அதிர்வெண்ணை 240 Hz இலிருந்து 480 Hz ஆக அதிகரிக்கும்</string>
+
+    <string name="tuning_category_title">தொடு அமைப்புகள்</string>
+    <string name="tuning_unavailable_summary">இந்தத் திரையில் தொடு அமைப்புகளை மாற்ற முடியாது.</string>
+    <string name="tune_up_threshold">விரல் விலகும் வரம்பு</string>
+    <string name="tune_tolerance">அசைவுகளுக்கான வரம்பு</string>
+    <string name="tune_aim_sensitivity">குறிவைக்கும் உணர்திறன்</string>
+    <string name="tune_tap_stability">தட்டுதலின் நிலைத்தன்மை</string>
+    <string name="tune_edge_filter">திரையோரத் தொடுதல்களை வடிகட்டுதல்</string>
+
+    <string name="expert_mode_title">முன்னமைவுகள்</string>
+    <string name="expert_mode_summary">நீங்கள் அமைத்த மதிப்புகளை மாற்றாமல் முன்னமைவுகளைப் பயன்படுத்தும்</string>
+    <string name="expert_preset_title">தொடு முன்னமைவு</string>
+
+    <string name="debug_title">தொடுதலைச் சரிபார்த்தல்</string>
+    <string name="debug_querying">மதிப்புகள் படிக்கப்படுகின்றன…</string>
+    <string name="debug_refresh">புதுப்பி</string>
+
+    <string name="reset_title">இயல்புநிலைக்கு மீட்டமை</string>
+    <string name="reset_message">இந்த ஆப்ஸின் கேம் பயன்முறையை மீட்டமைக்கவா? அது முடக்கப்பட்டு, நீங்கள் செய்த மாற்றங்கள் நீக்கப்படும்.</string>
+
+    <string name="touch_test_rate">%1$d Hz</string>
+    <string name="touch_test_stats">"உச்சம்: %1$d Hz    சராசரி (1 வி.): %2$d Hz"</string>
+    <string name="touch_test_dragging">விரலைத் தொடர்ந்து நகர்த்தவும்…</string>
+    <string name="touch_test_instruction">அளவிடத் தொட்டு இழுக்கவும்</string>
+
+    <string name="debug_panel_orientation">திரையின் திசை</string>
+
+    <string name="debug_mode_title">%1$s (%2$d)</string>
+
+    <string name="debug_mode_values">"தற்போதைய மதிப்பு: %1$s  இயல்பு: %2$s  குறைந்தபட்சம்: %3$s  அதிகபட்சம்: %4$s  மதிப்புகள்: %5$s"</string>
+</resources>

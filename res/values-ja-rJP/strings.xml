@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">NotGameTurbo</string>
+
+    <string name="sysfs_error_title">タッチ設定を利用できません</string>
+    <string name="sysfs_error_message">このデバイスは必要なタッチ設定に対応していないか、設定の変更が制限されているため、ゲームモードを利用できません。</string>
+    <string name="retry">再試行</string>
+    <string name="exit">終了</string>
+
+    <string name="games_category_title">ゲーム</string>
+    <string name="custom_category_title">追加したアプリ</string>
+
+    <string name="add_app_title">アプリを追加…</string>
+    <string name="add_app_dialog_title">アプリを選択</string>
+
+    <string name="remove_app_title">リストからアプリを削除しますか？</string>
+    <string name="remove_app_message">%1$s はアンインストールされず、ゲームモードの設定も保持されます。</string>
+    <string name="remove_app_confirm">リストから削除</string>
+    <string name="add_app_summary">追加したアプリを長押しすると、リストから削除できます</string>
+
+    <string name="no_games_summary">ゲームが見つかりません。下の項目からアプリを追加できます。</string>
+
+    <string name="app_enable_title">ゲームモード</string>
+    <string name="app_enabled">オン</string>
+
+    <string name="touch_test_title">タッチの検出頻度をテスト</string>
+    <string name="touch_test_game_mode">ゲームモード</string>
+
+    <string name="super_report_title">タッチの高速サンプリング</string>
+    <string name="super_report_summary">タッチの検出頻度を 240 Hz から 480 Hz に引き上げます</string>
+
+    <string name="tuning_category_title">タッチ設定</string>
+    <string name="tuning_unavailable_summary">この画面ではタッチ設定を変更できません。</string>
+    <string name="tune_up_threshold">指を離したときの検出しきい値</string>
+    <string name="tune_tolerance">指のぶれの許容範囲</string>
+    <string name="tune_aim_sensitivity">照準感度</string>
+    <string name="tune_tap_stability">タップの安定性</string>
+    <string name="tune_edge_filter">画面端の誤タッチ防止</string>
+
+    <string name="expert_mode_title">プリセット</string>
+    <string name="expert_mode_summary">手動設定の値を保持したまま、プリセットを適用します</string>
+    <string name="expert_preset_title">タッチ プロファイル</string>
+
+    <string name="debug_title">タッチ診断</string>
+    <string name="debug_querying">値を読み込んでいます…</string>
+    <string name="debug_refresh">更新</string>
+
+    <string name="reset_title">デフォルトに戻す</string>
+    <string name="reset_message">このアプリのゲームモードをリセットしますか？ このアプリではゲームモードがオフになり、カスタマイズした設定が消去されます。</string>
+
+    <string name="touch_test_rate">%1$d Hz</string>
+    <string name="touch_test_stats">"ピーク: %1$d Hz    平均（1 秒）: %2$d Hz"</string>
+    <string name="touch_test_dragging">そのまま指を動かしてください…</string>
+    <string name="touch_test_instruction">画面を指でなぞると測定できます</string>
+
+    <string name="debug_panel_orientation">画面の向き</string>
+
+    <string name="debug_mode_title">%1$s (%2$d)</string>
+
+    <string name="debug_mode_values">"現在値: %1$s  デフォルト値: %2$s  最小値: %3$s  最大値: %4$s  設定可能な値: %5$s"</string>
+</resources>

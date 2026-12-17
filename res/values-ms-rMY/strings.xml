@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">NotGameTurbo</string>
+
+    <string name="sysfs_error_title">Tetapan sentuhan tidak tersedia</string>
+    <string name="sysfs_error_message">Mod permainan tidak dapat dimulakan. Peranti ini tidak menyokong tetapan sentuhan yang diperlukan atau tidak membenarkan perubahan.</string>
+    <string name="retry">Cuba semula</string>
+    <string name="exit">Keluar</string>
+
+    <string name="games_category_title">Permainan</string>
+    <string name="custom_category_title">Apl yang ditambahkan</string>
+
+    <string name="add_app_title">Tambahkan apl…</string>
+    <string name="add_app_dialog_title">Pilih apl</string>
+
+    <string name="remove_app_title">Alih keluar apl daripada senarai?</string>
+    <string name="remove_app_message">%1$s akan kekal dipasang dan tetapan mod permainannya akan dikekalkan.</string>
+    <string name="remove_app_confirm">Alih keluar</string>
+    <string name="add_app_summary">Untuk mengalih keluar apl daripada senarai, sentuh dan tahan apl yang ditambahkan</string>
+
+    <string name="no_games_summary">Tiada permainan ditemui. Anda boleh menambahkan apl di bawah.</string>
+
+    <string name="app_enable_title">Mod permainan</string>
+    <string name="app_enabled">Hidup</string>
+
+    <string name="touch_test_title">Uji kadar pensampelan sentuhan</string>
+    <string name="touch_test_game_mode">Mod permainan</string>
+
+    <string name="super_report_title">Pensampelan sentuhan pantas</string>
+    <string name="super_report_summary">Meningkatkan kadar pensampelan sentuhan daripada 240 Hz kepada 480 Hz</string>
+
+    <string name="tuning_category_title">Tetapan sentuhan</string>
+    <string name="tuning_unavailable_summary">Skrin ini tidak membenarkan anda menyesuaikan tetapan sentuhan.</string>
+    <string name="tune_up_threshold">Ambang pengesanan jari diangkat</string>
+    <string name="tune_tolerance">Toleransi pergerakan kecil</string>
+    <string name="tune_aim_sensitivity">Kepekaan semasa membidik</string>
+    <string name="tune_tap_stability">Kestabilan ketikan</string>
+    <string name="tune_edge_filter">Penapis sentuhan di tepi skrin</string>
+
+    <string name="expert_mode_title">Profil praset</string>
+    <string name="expert_mode_summary">Menggunakan profil terbina dalam tanpa mengubah tetapan manual anda</string>
+    <string name="expert_preset_title">Profil sentuhan</string>
+
+    <string name="debug_title">Diagnostik sentuhan</string>
+    <string name="debug_querying">Membaca nilai…</string>
+    <string name="debug_refresh">Muat semula</string>
+
+    <string name="reset_title">Tetapkan semula kepada lalai</string>
+    <string name="reset_message">Tetapkan semula mod permainan untuk apl ini? Mod permainan akan dimatikan dan tetapan tersuainya akan dipadamkan.</string>
+
+    <string name="touch_test_rate">%1$d Hz</string>
+    <string name="touch_test_stats">"Puncak: %1$d Hz    Purata (1 s): %2$d Hz"</string>
+    <string name="touch_test_dragging">Terus seret jari anda…</string>
+    <string name="touch_test_instruction">Sentuh dan seret untuk mengukur</string>
+
+    <string name="debug_panel_orientation">Orientasi skrin</string>
+
+    <string name="debug_mode_title">%1$s (%2$d)</string>
+
+    <string name="debug_mode_values">"Semasa: %1$s  Lalai: %2$s  Min.: %3$s  Maks.: %4$s  Nilai: %5$s"</string>
+</resources>

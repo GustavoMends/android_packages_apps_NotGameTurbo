@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">NotGameTurbo</string>
+
+    <string name="sysfs_error_title">Настройки касаний недоступны</string>
+    <string name="sysfs_error_message">Не удалось запустить игровой режим. Устройство не поддерживает нужные настройки касаний или не позволяет их менять.</string>
+    <string name="retry">Повторить</string>
+    <string name="exit">Выйти</string>
+
+    <string name="games_category_title">Игры</string>
+    <string name="custom_category_title">Добавленные приложения</string>
+
+    <string name="add_app_title">Добавить приложение…</string>
+    <string name="add_app_dialog_title">Выберите приложение</string>
+
+    <string name="remove_app_title">Убрать приложение из списка?</string>
+    <string name="remove_app_message">Приложение %1$s останется на устройстве. Настройки игрового режима сохранятся.</string>
+    <string name="remove_app_confirm">Убрать</string>
+    <string name="add_app_summary">Чтобы убрать добавленное приложение из списка, нажмите на него и удерживайте</string>
+
+    <string name="no_games_summary">Игры не найдены. Добавьте приложения вручную в разделе ниже.</string>
+
+    <string name="app_enable_title">Игровой режим</string>
+    <string name="app_enabled">Включён</string>
+
+    <string name="touch_test_title">Тест частоты опроса сенсора</string>
+    <string name="touch_test_game_mode">Игровой режим</string>
+
+    <string name="super_report_title">Высокая частота опроса</string>
+    <string name="super_report_summary">Повышает частоту опроса сенсора с 240 до 480 Гц</string>
+
+    <string name="tuning_category_title">Настройки касаний</string>
+    <string name="tuning_unavailable_summary">Этот экран не поддерживает настройку касаний.</string>
+    <string name="tune_up_threshold">Порог отрыва пальца</string>
+    <string name="tune_tolerance">Допуск мелких движений</string>
+    <string name="tune_aim_sensitivity">Чувствительность прицела</string>
+    <string name="tune_tap_stability">Стабильность нажатий</string>
+    <string name="tune_edge_filter">Фильтрация касаний по краям</string>
+
+    <string name="expert_mode_title">Готовый профиль</string>
+    <string name="expert_mode_summary">Применяет профиль, сохраняя заданные вручную значения</string>
+    <string name="expert_preset_title">Профиль касаний</string>
+
+    <string name="debug_title">Диагностика касаний</string>
+    <string name="debug_querying">Чтение значений…</string>
+    <string name="debug_refresh">Обновить</string>
+
+    <string name="reset_title">Сбросить настройки</string>
+    <string name="reset_message">Сбросить настройки игрового режима для этого приложения? Игровой режим отключится, а ваши изменения будут отменены.</string>
+
+    <string name="touch_test_rate">%1$d Гц</string>
+    <string name="touch_test_stats">"Пик: %1$d Гц    Сред. (1 с): %2$d Гц"</string>
+    <string name="touch_test_dragging">Продолжайте двигать пальцем…</string>
+    <string name="touch_test_instruction">Для замера проведите пальцем</string>
+
+    <string name="debug_panel_orientation">Ориентация экрана</string>
+
+    <string name="debug_mode_title">%1$s (%2$d)</string>
+
+    <string name="debug_mode_values">"Текущее: %1$s  По умолчанию: %2$s  Мин.: %3$s  Макс.: %4$s  Значения: %5$s"</string>
+</resources>
